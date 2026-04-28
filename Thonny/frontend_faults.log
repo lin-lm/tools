@@ -1,0 +1,35 @@
+Windows fatal exception: access violation
+
+Thread 0x00000d0c (most recent call first):
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\common.py", line 772 in read_one_incoming_message_str
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\running.py", line 1249 in _listen_stderr
+  File "D:\WorkSpace\Thonny\lib\threading.py", line 953 in run
+  File "D:\WorkSpace\Thonny\lib\threading.py", line 1016 in _bootstrap_inner
+  File "D:\WorkSpace\Thonny\lib\threading.py", line 973 in _bootstrap
+
+Thread 0x00008114 (most recent call first):
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\common.py", line 772 in read_one_incoming_message_str
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\running.py", line 1209 in _listen_stdout
+  File "D:\WorkSpace\Thonny\lib\threading.py", line 953 in run
+  File "D:\WorkSpace\Thonny\lib\threading.py", line 1016 in _bootstrap_inner
+  File "D:\WorkSpace\Thonny\lib\threading.py", line 973 in _bootstrap
+
+Thread 0x000061a0 (most recent call first):
+  File "D:\WorkSpace\Thonny\lib\socket.py", line 293 in accept
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\workbench.py", line 552 in server_loop
+  File "D:\WorkSpace\Thonny\lib\threading.py", line 953 in run
+  File "D:\WorkSpace\Thonny\lib\threading.py", line 1016 in _bootstrap_inner
+  File "D:\WorkSpace\Thonny\lib\threading.py", line 973 in _bootstrap
+
+Current thread 0x000025dc (most recent call first):
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\misc_utils.py", line 527 in _copy_to_windows_clipboard
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\misc_utils.py", line 481 in copy_to_clipboard
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\workbench.py", line 2393 in destroy
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\workbench.py", line 2343 in _on_close
+  File "D:\WorkSpace\Thonny\lib\tkinter\__init__.py", line 1921 in __call__
+  File "D:\WorkSpace\Thonny\lib\tkinter\__init__.py", line 1458 in mainloop
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\__init__.py", line 280 in launch
+  File "D:\WorkSpace\Thonny\lib\site-packages\thonny\__main__.py", line 4 in <module>
+  File "D:\WorkSpace\Thonny\lib\runpy.py", line 86 in _run_code
+  File "D:\WorkSpace\Thonny\lib\runpy.py", line 227 in run_module
+  File "<string>", line 3 in <module>
